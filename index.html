@@ -117,7 +117,7 @@ footer{border-top:1px solid var(--bd);margin-top:70px;padding:40px 16px;backgrou
 const $=s=>document.querySelector(s),esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ic=n=>`<svg class="i"><use href="#${n}"/></svg>`;
 /* رابط Google Apps Script. فارغ = وضع تجريبي. صورة الأستاذ: رابط الصورة (مثلا teacher.png) */
-const API="",TEACHER_IMG="";
+const API="https://script.google.com/macros/s/AKfycbx1M6QiIFwy3VOpIei2FSf5h61XLzLpQ9ZW4y88V8yMdUf5_29iSv7XAAixTj7yq4Oi5A/exec",TEACHER_IMG="";
 const LV={p:"ابتدائي",m:"متوسط",s:"ثانوي"},YR={p:5,m:4,s:3},LI={p:"pen",m:"rule",s:"cap"};
 const SUBJ={p:["العربية","الرياضيات","الفرنسية","العلوم"],m:["العربية","الرياضيات","الفيزياء","الإنجليزية","التاريخ"],s:["الرياضيات","الفيزياء","علوم الطبيعة","الفلسفة","العربية","الإنجليزية"]};
 const S={st:{},u:null,t:"",v:"home",dt:"c",lv:"s",yr:0,sj:"",courses:[],orders:[],notes:[]};
