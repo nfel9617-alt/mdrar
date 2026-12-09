@@ -126,7 +126,7 @@ footer{border-top:1px solid var(--bd);margin-top:70px;padding:40px 16px;backgrou
 const $=s=>document.querySelector(s),esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ic=n=>`<svg class="i"><use href="#${n}"/></svg>`;
 /* رابط Google Apps Script. فارغ = وضع تجريبي. صورة الأستاذ: رابط الصورة (مثلا teacher.png) */
-const API="https://script.google.com/macros/s/AKfycbya33u3NoXHmW66wZGR2BxBUA4bXuZA6bTAPSUTv2aWO2SA2JdZeqO-R9Sue3t5dnuo-Q/exec",TEACHER_IMG="",LOGO="logo.png";/* LOGO: رابط الشعار (مثلا logo.png بجانب index.html) */
+const API="https://script.google.com/macros/s/AKfycbya33u3NoXHmW66wZGR2BxBUA4bXuZA6bTAPSUTv2aWO2SA2JdZeqO-R9Sue3t5dnuo-Q/exec",TEACHER_IMG="",LOGO="midrar.logo.png";/* LOGO: رابط الشعار (مثلا logo.png بجانب index.html) */
 const mk=()=>LOGO?`<img class="lgi" src="${esc(LOGO)}" alt="مدرار">`:"<i>م</i>";if(LOGO){const l=document.createElement("link");l.rel="icon";l.href=LOGO;document.head.appendChild(l)}
 const LV={p:"ابتدائي",m:"متوسط",s:"ثانوي"},YR={p:5,m:4,s:3},LI={p:"pen",m:"rule",s:"cap"};
 const SUBJ={p:["العربية","الرياضيات","الفرنسية","العلوم"],m:["العربية","الرياضيات","الفيزياء","الإنجليزية","التاريخ"],s:["الرياضيات","الفيزياء","علوم الطبيعة","الفلسفة","العربية","الإنجليزية"]};
