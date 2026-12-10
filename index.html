@@ -154,7 +154,7 @@ footer{border-top:1px solid var(--bd);margin-top:70px;padding:40px 16px;backgrou
 const $=s=>document.querySelector(s),esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ic=n=>`<svg class="i"><use href="#${n}"/></svg>`;
 /* رابط Google Apps Script. فارغ = وضع تجريبي. صورة الأستاذ: رابط الصورة (مثلا teacher.png) */
-const API="",TEACHER_IMG="",LOGO="",PHONE="",TG_LINK="";/* TG_LINK: رابط تيليجرام الإدارة مثل https://t.me/اسم_الحساب *//* PHONE: رقم هاتف الدعم مثل 0555123456 */
+const API="https://script.google.com/macros/s/AKfycbyeWHWdxIkEKVx-Ryibk5aqLei1u80tcTD8R-iI2bKDqZEO6r1UWUSvKvYzHRY3Kp_jpw/exec",TEACHER_IMG="ziwan.jpg",LOGO="midrar.logo.jpg",PHONE="+213 557 67 28 71",TG_LINK="https://t.me/+gKZebo_X7kQxY2U0";/* TG_LINK: رابط تيليجرام الإدارة مثل https://t.me/اسم_الحساب *//* PHONE: رقم هاتف الدعم مثل 0555123456 */
 const DEV=/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)?"mobile":"desktop";/* LOGO: رابط الشعار (مثلا logo.png بجانب index.html) */
 const mk=()=>LOGO?`<img class="lgi" src="${esc(LOGO)}" alt="مدرار">`:"<i>م</i>";if(LOGO){const l=document.createElement("link");l.rel="icon";l.href=LOGO;document.head.appendChild(l)}
 const LV={p:"ابتدائي",m:"متوسط",s:"ثانوي"},YR={p:5,m:4,s:3},LI={p:"pen",m:"rule",s:"cap"};
