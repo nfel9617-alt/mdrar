@@ -30,7 +30,7 @@ input,select,textarea{width:100%;padding:11px 13px;margin:4px 0;border:1.5px sol
 <script>
 const $=s=>document.querySelector(s),esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* رابط Google Apps Script نفسه المستعمل في index.html. فارغ = وضع تجريبي (دخول: admin@madrar.dz وأي كلمة سر) */
-const API="";
+const API="https://script.google.com/macros/s/AKfycbzapvirj1DM0pwxl-rlbaKMEMY7WyT3tkS8WUQ1vSRQMHUb3zxsZT2p5Tc_wblCETJ39g/exec";
 const LV={p:"ابتدائي",m:"متوسط",s:"ثانوي"},OS={w:["بانتظار التأكيد","y"],c:["بانتظار تفعيل الطالب","y"],a:["مفعّل","g"],n:["مرفوض","x"]},CS={ok:["منشورة","g"],wait:["قيد المراجعة","y"],no:["محجوبة","x"]};
 const S={t:"",u:null,tab:"ov"};try{S.t=localStorage.getItem("mdr_at")||""}catch(e){}
 const dt=x=>x?new Date(+x).toLocaleDateString("ar-DZ"):"";const pw=()=>Math.random().toString(36).slice(2,10);
