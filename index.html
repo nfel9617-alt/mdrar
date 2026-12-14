@@ -170,7 +170,7 @@ footer{border-top:1px solid var(--bd);margin-top:70px;padding:40px 16px;backgrou
 const $=s=>document.querySelector(s),esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ic=n=>`<svg class="i"><use href="#${n}"/></svg>`;
 /* رابط Google Apps Script. فارغ = وضع تجريبي. صورة الأستاذ: رابط الصورة (مثلا teacher.png) */
-const API="https://script.google.com/macros/s/AKfycbyfZ8b6gnMpLBjp77U1t3zEr1kZZjPVT6nPkp10QvUrj2cZa-QDHHT3SXXUuwb30AkAew/exec",TEACHER_IMG="",LOGO="",PHONE="",TG_LINK="";/* TG_LINK: رابط تيليجرام الإدارة مثل https://t.me/اسم_الحساب *//* PHONE: رقم هاتف الدعم مثل 0555123456 */
+const API="https://script.google.com/macros/s/AKfycbyfZ8b6gnMpLBjp77U1t3zEr1kZZjPVT6nPkp10QvUrj2cZa-QDHHT3SXXUuwb30AkAew/exec",TEACHER_IMG="",LOGO="midrar.logo.jpg",PHONE="",TG_LINK="";/* TG_LINK: رابط تيليجرام الإدارة مثل https://t.me/اسم_الحساب *//* PHONE: رقم هاتف الدعم مثل 0555123456 */
 const DEV=/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)?"mobile":"desktop";/* LOGO: رابط الشعار (مثلا logo.png بجانب index.html) */
 const BR="مِدْرَار";/* اسم المنصة مشكولاً للعرض */
 const mk=()=>LOGO?`<img class="lgi" src="${esc(LOGO)}" alt="مدرار">`:"<i>م</i>";if(LOGO){const l=document.createElement("link");l.rel="icon";l.href=LOGO;document.head.appendChild(l)}
