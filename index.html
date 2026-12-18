@@ -195,7 +195,7 @@ footer{border-top:1px solid var(--bd);margin-top:70px;padding:40px 16px;backgrou
 const $=s=>document.querySelector(s),esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ic=n=>`<svg class="i"><use href="#${n}"/></svg>`;
 /* رابط Google Apps Script. فارغ = وضع تجريبي. صورة الأستاذ: رابط الصورة (مثلا teacher.png) */
-const API="https://script.google.com/macros/s/AKfycby2xdVoKs3nSt0z51lR2TzG9G-Le-Snt89JtTT7sHRPp_2N3P5WmtNmqTRdI-z0ZYlnvg/exec",TEACHER_IMG="ziwan.jpg",LOGO="midrar.logo.jpg",PHONE="0552551900",TG_LINK="https://t.me/+2y2ubByD__A0NTQ8",LVIMG={p:"levels/primary.png",m:"levels/middel.png",s:"levels/secandary.png"};/* LVIMG: صور الأطوار مثل levels/primary.jpg *//* TG_LINK: رابط تيليجرام الإدارة مثل https://t.me/اسم_الحساب *//* PHONE: رقم هاتف الدعم مثل 0555123456 */
+const API="https://script.google.com/macros/s/AKfycby2xdVoKs3nSt0z51lR2TzG9G-Le-Snt89JtTT7sHRPp_2N3P5WmtNmqTRdI-z0ZYlnvg/exec",TEACHER_IMG="ziwan.jpg",LOGO="midrar.logo.jpg",PHONE="0552551900",TG_LINK="https://t.me/+2y2ubByD__A0NTQ8",LVIMG={p:"levels/primary.png",m:"levels/middle.png",s:"levels/secondary.png"};/* LVIMG: صور الأطوار مثل levels/primary.jpg *//* TG_LINK: رابط تيليجرام الإدارة مثل https://t.me/اسم_الحساب *//* PHONE: رقم هاتف الدعم مثل 0555123456 */
 const DEV=/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)?"mobile":"desktop";/* LOGO: رابط الشعار (مثلا logo.png بجانب index.html) */
 const BR="مِدْرَار";/* اسم المنصة مشكولاً للعرض */
 const mk=()=>LOGO?`<img class="lgi" src="${esc(LOGO)}" alt="مدرار">`:"<i>م</i>";if(LOGO){const l=document.createElement("link");l.rel="icon";l.href=LOGO;document.head.appendChild(l)}
